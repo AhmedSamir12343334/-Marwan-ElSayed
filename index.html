@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TeeCraft - ستايلك يبدأ من التيشيرت">
+    <title>TeeCraft — ستايلك يبدأ من التيشيرت 👕🔥</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="logo">
+                <svg width="32" height="28" viewBox="0 0 40 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M39.8881 14.7017C39.7481 14.8365 36.4328 18.0252 34.1812 19.4895C34.0309 19.5871 33.8333 19.5607 33.7139 19.427C33.6933 19.404 31.8615 17.3501 30.181 15.3233V35.0873C30.181 35.2727 30.0422 35.4289 29.8588 35.4495C29.8097 35.4552 24.895 36 19.9998 36C15.1045 36 10.1904 35.4552 10.1413 35.4495C9.95741 35.4289 9.81863 35.2727 9.81863 35.0873V15.3233C8.1387 17.3502 6.30686 19.404 6.28627 19.427C6.16689 19.5608 5.9687 19.5871 5.81903 19.4896C3.56735 18.0253 0.251461 14.8366 0.111532 14.7017C-0.00386985 14.5903 -0.0329958 14.4164 0.0395568 14.2729C0.224636 13.9072 4.59837 5.29411 6.61699 3.76148C8.65964 2.21048 15.2422 0.105548 15.5215 0.0171563C15.6632 -0.0281749 15.8174 0.0183131 15.9117 0.133127C15.9145 0.136554 16.203 0.48785 16.6885 0.941327C17.6081 1.79948 18.7843 2.27249 19.9998 2.27249C21.2153 2.27249 22.3914 1.79948 23.3111 0.941327C23.7966 0.48785 24.0857 0.136554 24.0885 0.133127C24.1822 0.0183131 24.337 -0.0275969 24.478 0.0171563C24.7574 0.105548 31.3405 2.21048 33.3832 3.76148C35.4012 5.29411 39.7755 13.9072 39.9606 14.2729C40.0332 14.4164 40.0035 14.5903 39.8881 14.7017Z" fill="currentColor"/>
+                </svg>
+                <span class="logo-text">TeeCraft</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#hero">الرئيسية</a></li>
+                <li><a href="#features">مميزاتنا</a></li>
+                <li><a href="#products">المنتجات</a></li>
+                <li><a href="#how-it-works">طريقة الطلب</a></li>
+                <li><a href="#testimonials">الآراء</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="nav-cart-btn" id="navCartBtn" aria-label="السلة">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span class="cart-badge" id="cartBadge" style="display:none;">0</span>
+                </button>
+                <a href="#products" class="btn btn-primary btn-sm">تسوق الآن</a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><a href="#hero" class="mobile-link">الرئيسية</a></li>
+            <li><a href="#features" class="mobile-link">مميزاتنا</a></li>
+            <li><a href="#products" class="mobile-link">المنتجات</a></li>
+            <li><a href="#how-it-works" class="mobile-link">طريقة الطلب</a></li>
+            <li><a href="#testimonials" class="mobile-link">الآراء</a></li>
+            <li><a href="#products" class="btn btn-primary btn-block mobile-link">تسوق الآن</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="badge">🔥 تشكيلة جديدة 2026</div>
+                <h1 class="hero-title">ستايلك يبدأ<br>من التيشيرت <span class="emoji-float">👕</span></h1>
+                <p class="hero-subtitle">اكتشف مجموعة مميزة من التيشيرتات العصرية بخامات مريحة وتصميمات تناسب كل يوم. اختار اللي يعبر عنك!</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary btn-large">تسوق الآن</a>
+                    <a href="#features" class="btn btn-outline btn-large">اكتشف المزيد</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-num">+15K</span>
+                        <span class="stat-text">عميل سعيد</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-num">+200</span>
+                        <span class="stat-text">تصميم مميز</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-num">4.9★</span>
+                        <span class="stat-text">تقييم العملاء</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal delay-1">
+                <div class="image-backdrop"></div>
+                <img src="assets/hero-lifestyle.png" alt="تيشيرت عصري" class="hero-img">
+                <div class="floating-card">
+                    <img src="assets/t-shirt-sample.png" alt="T-Shirt" class="floating-img">
+                    <div class="floating-info">
+                        <span class="floating-name">تيشيرت أبيض</span>
+                        <span class="floating-price">200 ج.م</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">لماذا TeeCraft؟</span>
+                <h2 class="section-title">مميزات تخليك تختارنا</h2>
+                <p class="section-subtitle">كل تيشيرت من عندنا مصنوع بعناية فائقة عشان تحصل على أفضل تجربة</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card reveal delay-1">
+                    <div class="icon-wrapper icon-cotton">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></svg>
+                    </div>
+                    <h3>قطن 100% مريح</h3>
+                    <p>خامات قطن طبيعي ناعمة على البشرة وتتنفس طول اليوم.</p>
+                </div>
+                <div class="feature-card reveal delay-2">
+                    <div class="icon-wrapper icon-design">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.912 5.813a2 2 0 0 0 1.272 1.278L21 12l-5.816 1.91a2 2 0 0 0-1.275 1.278L12 21l-1.912-5.813a2 2 0 0 0-1.277-1.278L3 12l5.811-1.91a2 2 0 0 0 1.28-1.277L12 3z"/></svg>
+                    </div>
+                    <h3>تصميمات عصرية</h3>
+                    <p>تصميمات تريندي تناسب كل الأذواق ومختلف المناسبات.</p>
+                </div>
+                <div class="feature-card reveal delay-3">
+                    <div class="icon-wrapper icon-color">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="10.5" r="2.5"/><circle cx="8.5" cy="7.5" r="2.5"/><circle cx="6.5" cy="12.5" r="2.5"/><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 14.663 3.04094 17.0829 4.73812 18.875C5.5 19.7 6.5 20 7.5 20C9 20 10 19 11 18L12 22Z"/></svg>
+                    </div>
+                    <h3>ألوان ثابتة</h3>
+                    <p>ألوان مقاومة للغسيل تدوم لفترة طويلة بدون بهتان.</p>
+                </div>
+                <div class="feature-card reveal delay-4">
+                    <div class="icon-wrapper icon-delivery">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    </div>
+                    <h3>توصيل سريع</h3>
+                    <p>شحن سريع لباب بيتك خلال 2-5 أيام عمل.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">منتجاتنا</span>
+                <h2 class="section-title">اختار اللي يناسبك</h2>
+                <p class="section-subtitle">تشكيلة واسعة من التيشيرتات بأنماط مختلفة تناسب كل الأذواق</p>
+            </div>
+            
+            <div class="filters reveal">
+                <button class="filter-btn active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="casual">كاجوال</button>
+                <button class="filter-btn" data-filter="printed">مطبوع</button>
+                <button class="filter-btn" data-filter="basic">بيسك</button>
+                <button class="filter-btn" data-filter="oversized">أوفر سايز</button>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Casual -->
+                <div class="product-card reveal" data-category="casual" data-name="تيشيرت كاجوال نيفي" data-price="200" data-img="assets/product-casual.png" data-category-label="كاجوال">
+                    <div class="product-badge new">جديد</div>
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-casual.png" alt="تيشيرت كاجوال نيفي" class="product-img">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">عرض سريع</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">كاجوال</span>
+                        <h3 class="product-name">تيشيرت كاجوال نيفي</h3>
+                        <div class="product-bottom">
+                            <span class="product-price">200 ج.م</span>
+                            <button class="btn-cart" aria-label="أضف للسلة"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="casual" data-name="تيشيرت كاجوال بوردو" data-price="220" data-img="assets/product-casual2.png" data-category-label="كاجوال">
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-casual2.png" alt="تيشيرت كاجوال بوردو" class="product-img">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">عرض سريع</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">كاجوال</span>
+                        <h3 class="product-name">تيشيرت كاجوال بوردو</h3>
+                        <div class="product-bottom">
+                            <span class="product-price">220 ج.م</span>
+                            <button class="btn-cart" aria-label="أضف للسلة"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Printed -->
+                <div class="product-card reveal" data-category="printed" data-name="تيشيرت مطبوع أخضر" data-price="250" data-img="assets/product-printed.png" data-category-label="مطبوع">
+                    <div class="product-badge hot">🔥 الأكثر مبيعًا</div>
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-printed.png" alt="تيشيرت مطبوع أخضر" class="product-img">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">عرض سريع</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">مطبوع</span>
+                        <h3 class="product-name">تيشيرت مطبوع أخضر</h3>
+                        <div class="product-bottom">
+                            <span class="product-price">250 ج.م</span>
+                            <button class="btn-cart" aria-label="أضف للسلة"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="printed" data-name="تيشيرت مطبوع رمادي" data-price="230" data-img="assets/product-printed2.png" data-category-label="مطبوع">
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-printed2.png" alt="تيشيرت مطبوع رمادي" class="product-img">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">عرض سريع</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">مطبوع</span>
+                        <h3 class="product-name">تيشيرت مطبوع رمادي</h3>
+                        <div class="product-bottom">
+                            <span class="product-price">230 ج.م</span>
+                            <button class="btn-cart" aria-label="أضف للسلة"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Basic -->
+                <div class="product-card reveal" data-category="basic" data-name="تيشيرت بيسك أبيض" data-price="150" data-img="assets/product-basic.png" data-category-label="بيسك">
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-basic.png" alt="تيشيرت بيسك أبيض" class="product-img">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">عرض سريع</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">بيسك</span>
+                        <h3 class="product-name">تيشيرت بيسك أبيض</h3>
+                        <div class="product-bottom">
+                            <span class="product-price">150 ج.م</span>
+                            <button class="btn-cart" aria-label="أضف للسلة"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="basic" data-name="تيشيرت بيسك أسود" data-price="150" data-img="assets/product-basic2.png" data-category-label="بيسك">
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-basic2.png" alt="تيشيرت بيسك أسود" class="product-img">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">عرض سريع</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">بيسك</span>
+                        <h3 class="product-name">تيشيرت بيسك أسود</h3>
+                        <div class="product-bottom">
+                            <span class="product-price">150 ج.م</span>
+                            <button class="btn-cart" aria-label="أضف للسلة"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oversized -->
+                <div class="product-card reveal" data-category="oversized" data-name="تيشيرت أوفر سايز أسود" data-price="280" data-img="assets/product-oversized.png" data-category-label="أوفر سايز">
+                    <div class="product-badge trend">ترند</div>
+                    <div class="product-img-wrapper">
+                        <img src="assets/product-oversized.png" alt="تيشيرت أوفر سايز أسود" class="product-img">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">عرض سريع</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">أوفر سايز</span>
+                        <h3 class="product-name">تيشيرت أوفر سايز أسود</h3>
+                        <div class="product-bottom">
+                            <span class="product-price">280 ج.م</span>
+                            <button class="btn-cart" aria-label="أضف للسلة"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-category="oversized" data-name="تيشيرت أوفر سايز أبيض" data-price="260" data-img="assets/t-shirt-sample.png" data-category-label="أوفر سايز">
+                    <div class="product-img-wrapper">
+                        <img src="assets/t-shirt-sample.png" alt="تيشيرت أوفر سايز أبيض" class="product-img">
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">عرض سريع</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">أوفر سايز</span>
+                        <h3 class="product-name">تيشيرت أوفر سايز أبيض</h3>
+                        <div class="product-bottom">
+                            <span class="product-price">260 ج.م</span>
+                            <button class="btn-cart" aria-label="أضف للسلة"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">سهل وبسيط</span>
+                <h2 class="section-title">إزاي تطلب؟</h2>
+                <p class="section-subtitle">3 خطوات بسيطة وهتوصلك لحد باب البيت</p>
+            </div>
+            <div class="steps-container">
+                <div class="step reveal delay-1">
+                    <div class="step-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    </div>
+                    <h3>اختار المنتج والمقاس</h3>
+                    <p>تصفح التشكيلة واختار التيشيرت اللي يعجبك مع المقاس المناسب.</p>
+                </div>
+                <div class="step-connector reveal delay-2"></div>
+                <div class="step reveal delay-2">
+                    <div class="step-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    </div>
+                    <h3>أضف للسلة</h3>
+                    <p>أضف المنتجات اللي عايزها وأكمل بيانات الطلب بسهولة.</p>
+                </div>
+                <div class="step-connector reveal delay-3"></div>
+                <div class="step reveal delay-3">
+                    <div class="step-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                    </div>
+                    <h3>توصيل سريع</h3>
+                    <p>هنوصلك الطلب لباب بيتك في أسرع وقت ممكن.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials (Manual Slider) -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">آراء عملائنا</span>
+                <h2 class="section-title">اللي جربوا، قالوا إيه؟</h2>
+                <p class="section-subtitle">آلاف العملاء اختاروا TeeCraft وشاركوا تجربتهم</p>
+            </div>
+            
+            <div class="slider-container reveal">
+                <button class="slider-btn prev-btn" id="prevBtn" aria-label="السابق">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+
+                <div class="testimonials-slider">
+                    <div class="testimonials-track" id="testimonialsTrack">
+                        <!-- Cards -->
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="review-text">"الخامة ممتازة جدًا والقطن ناعم ومريح جدًا في الصيف، مش هتندم أبدًا 👌"</p>
+                            <div class="author">
+                                <div class="author-avatar bg-blue">أ</div>
+                                <div class="author-info">
+                                    <h4>أحمد محمد</h4>
+                                    <span>القاهرة</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="review-text">"المقاسات مظبوطة جدًا ومش محتاج أستبدل زي الأماكن التانية، شكرًا TeeCraft!"</p>
+                            <div class="author">
+                                <div class="author-avatar bg-purple">س</div>
+                                <div class="author-info">
+                                    <h4>سارة علي</h4>
+                                    <span>الإسكندرية</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="review-text">"تيشيرت الأوفر سايز يجنن! خامة تقيلة وتغسله وتربسه زي ما هو."</p>
+                            <div class="author">
+                                <div class="author-avatar bg-orange">م</div>
+                                <div class="author-info">
+                                    <h4>محمود حسن</h4>
+                                    <span>الجيزة</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p class="review-text">"سرعة في التوصيل وتغليف محترم جدا. أكيد هطلب تاني قريب."</p>
+                            <div class="author">
+                                <div class="author-avatar bg-green">ن</div>
+                                <div class="author-info">
+                                    <h4>نورهان طارق</h4>
+                                    <span>المنصورة</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-btn next-btn" id="nextBtn" aria-label="التالي">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Offer Section -->
+    <section class="offer" id="offer">
+        <div class="container">
+            <div class="offer-container reveal">
+                <div class="offer-content">
+                    <span class="offer-badge">🎉 عرض خاص</span>
+                    <h2 class="offer-title">اشترِ 2 واحصل على<br><span class="offer-highlight">خصم 15%</span></h2>
+                    <p class="offer-desc">أو شحن مجاني على جميع الطلبات فوق 400 ج.م — العرض لفترة محدودة!</p>
+                    <div class="offer-timer" id="offerTimer">
+                        <div class="time-block">
+                            <span class="time-num" id="timerDays">03</span>
+                            <span class="time-label">يوم</span>
+                        </div>
+                        <span class="time-sep">:</span>
+                        <div class="time-block">
+                            <span class="time-num" id="timerHours">12</span>
+                            <span class="time-label">ساعة</span>
+                        </div>
+                        <span class="time-sep">:</span>
+                        <div class="time-block">
+                            <span class="time-num" id="timerMinutes">45</span>
+                            <span class="time-label">دقيقة</span>
+                        </div>
+                        <span class="time-sep">:</span>
+                        <div class="time-block">
+                            <span class="time-num" id="timerSeconds">00</span>
+                            <span class="time-label">ثانية</span>
+                        </div>
+                    </div>
+                    <a href="#products" class="btn btn-primary btn-large">استفيد من العرض</a>
+                </div>
+                <div class="offer-images">
+                    <img src="assets/product-casual.png" alt="عرض" class="offer-img offer-img-1" loading="lazy">
+                    <img src="assets/product-printed.png" alt="عرض" class="offer-img offer-img-2" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta" id="final-cta">
+        <div class="container">
+            <div class="final-cta-inner reveal">
+                <h2 class="final-cta-title">جاهز تغيّر ستايلك؟ 😎</h2>
+                <p class="final-cta-desc">انضم لآلاف العملاء اللي اختاروا TeeCraft لستايلهم اليومي</p>
+                <a href="#products" class="btn btn-primary btn-large">اطلب الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col footer-brand">
+                <a href="#" class="logo">
+                    <svg width="28" height="24" viewBox="0 0 40 36" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M39.8881 14.7017C39.7481 14.8365 36.4328 18.0252 34.1812 19.4895C34.0309 19.5871 33.8333 19.5607 33.7139 19.427C33.6933 19.404 31.8615 17.3501 30.181 15.3233V35.0873C30.181 35.2727 30.0422 35.4289 29.8588 35.4495C29.8097 35.4552 24.895 36 19.9998 36C15.1045 36 10.1904 35.4552 10.1413 35.4495C9.95741 35.4289 9.81863 35.2727 9.81863 35.0873V15.3233C8.1387 17.3502 6.30686 19.404 6.28627 19.427C6.16689 19.5608 5.9687 19.5871 5.81903 19.4896C3.56735 18.0253 0.251461 14.8366 0.111532 14.7017C-0.00386985 14.5903 -0.0329958 14.4164 0.0395568 14.2729C0.224636 13.9072 4.59837 5.29411 6.61699 3.76148C8.65964 2.21048 15.2422 0.105548 15.5215 0.0171563C15.6632 -0.0281749 15.8174 0.0183131 15.9117 0.133127C15.9145 0.136554 16.203 0.48785 16.6885 0.941327C17.6081 1.79948 18.7843 2.27249 19.9998 2.27249C21.2153 2.27249 22.3914 1.79948 23.3111 0.941327C23.7966 0.48785 24.0857 0.136554 24.0885 0.133127C24.1822 0.0183131 24.337 -0.0275969 24.478 0.0171563C24.7574 0.105548 31.3405 2.21048 33.3832 3.76148C35.4012 5.29411 39.7755 13.9072 39.9606 14.2729C40.0332 14.4164 40.0035 14.5903 39.8881 14.7017Z" />
+                    </svg>
+                    <span class="logo-text">TeeCraft</span>
+                </a>
+                <p class="footer-tagline">ستايلك يبدأ من هنا — تيشيرتات عصرية بخامات مميزة وأسعار تنافسية.</p>
+            </div>
+            <div class="footer-col footer-links">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#hero">الرئيسية</a></li>
+                    <li><a href="#products">المنتجات</a></li>
+                    <li><a href="#features">مميزاتنا</a></li>
+                    <li><a href="#testimonials">آراء العملاء</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-links">
+                <h4>تواصل معنا</h4>
+                <ul>
+                    <li><a href="#">واتساب</a></li>
+                    <li><a href="#">إنستجرام</a></li>
+                    <li><a href="#">فيسبوك</a></li>
+                    <li><a href="#">تيك توك</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TeeCraft. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll Navigation -->
+    <div class="scroll-nav" id="scrollNav">
+        <button id="scrollTopBtn" class="scroll-btn" aria-label="الصعود للأعلى">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+        </button>
+        <div class="scroll-divider"></div>
+        <button id="scrollBottomBtn" class="scroll-btn" aria-label="النزول للأسفل">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="quickViewModal">
+            <button class="modal-close" id="modalClose" aria-label="إغلاق">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <div class="modal-body">
+                <div class="modal-img-side">
+                    <img src="" alt="" id="modalImg" class="modal-product-img">
+                    <span class="modal-category-badge" id="modalCategoryBadge"></span>
+                </div>
+                <div class="modal-info-side">
+                    <h2 class="modal-product-name" id="modalProductName"></h2>
+                    <p class="modal-product-price" id="modalProductPrice"></p>
+                    <p class="modal-product-desc">تيشيرت مصنوع من قطن 100% ناعم ومريح، بخياطة محكمة وألوان ثابتة تتحمل الغسيل المتكرر.</p>
+
+                    <div class="modal-sizes">
+                        <h4>اختار المقاس</h4>
+                        <div class="size-options">
+                            <button class="size-btn" data-size="XS">XS</button>
+                            <button class="size-btn" data-size="S">S</button>
+                            <button class="size-btn active" data-size="M">M</button>
+                            <button class="size-btn" data-size="L">L</button>
+                            <button class="size-btn" data-size="XL">XL</button>
+                            <button class="size-btn" data-size="XXL">XXL</button>
+                        </div>
+                    </div>
+
+                    <div class="modal-guide">
+                        <details>
+                            <summary>دليل المقاسات</summary>
+                            <table class="size-table">
+                                <thead><tr><th>المقاس</th><th>الصدر (سم)</th><th>الطول (سم)</th></tr></thead>
+                                <tbody>
+                                    <tr><td>XS</td><td>88</td><td>68</td></tr>
+                                    <tr><td>S</td><td>92</td><td>70</td></tr>
+                                    <tr><td>M</td><td>96</td><td>72</td></tr>
+                                    <tr><td>L</td><td>100</td><td>74</td></tr>
+                                    <tr><td>XL</td><td>106</td><td>76</td></tr>
+                                    <tr><td>XXL</td><td>112</td><td>78</td></tr>
+                                </tbody>
+                            </table>
+                        </details>
+                    </div>
+
+                    <div class="modal-qty">
+                        <h4>الكمية</h4>
+                        <div class="qty-control">
+                            <button class="qty-btn" id="qtyMinus">−</button>
+                            <span class="qty-num" id="qtyNum">1</span>
+                            <button class="qty-btn" id="qtyPlus">+</button>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-primary btn-large modal-add-btn" id="modalAddToCart">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                        أضف للسلة
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>🛒 سلة المشتريات</h3>
+            <button class="cart-close-btn" id="cartCloseBtn" aria-label="إغلاق السلة">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="cart-empty" id="cartEmpty">
+                <svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#cbd5e1" stroke-width="1.5"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                <p>السلة فاضية دلوقتي</p>
+                <a href="#products" class="btn btn-primary" id="cartEmptyShop">تسوق الآن</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="cart-total-row">
+                <span>الإجمالي</span>
+                <span class="cart-total-price" id="cartTotalPrice">0 ج.م</span>
+            </div>
+            <button class="btn btn-primary btn-large" style="width:100%;">أتمم الشراء →</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
